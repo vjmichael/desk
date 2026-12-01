@@ -1,5 +1,11 @@
 # Maj Vaj / Desk
 
+**Notice** I have stopped working on this. From my own research, AI assisted or automated trading is not profitable
+from the data I have studied. Backtesting may yield favorable result but does not reflect live trading. This project
+was to replicate what users posted on social media to substantiate their claims. I cannot substantiate their claims.
+Part of it is that they do not reveal all their data because 1. they are shilling 2. they do not want more competitors
+3. they are only backtesting or on a simulated exchange.
+
 **Maj Vaj** is a 24/7 paper-trading desk: Freqtrade + FreqAI places the (paper) orders, Grok checks news and X
 sentiment and issues a verdict, and your money rules cap everything. **Desk** is its front door: keys, web page,
 Telegram reports. Install or update on a Debian server with `deploy/majvaj-install.sh` (as root).
